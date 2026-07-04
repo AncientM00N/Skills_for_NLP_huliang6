@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi-Agent Web Workflow"
+  short_description: "Guide staged web generation agents"
+  default_prompt: "Use $multi-agent-web-workflow to plan, implement, review, and fix a generated web page."

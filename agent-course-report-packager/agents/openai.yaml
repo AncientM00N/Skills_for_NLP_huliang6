@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Course Report Packager"
+  short_description: "Package agent projects for coursework"
+  default_prompt: "Use $agent-course-report-packager to turn an agent project into a course report and demo plan."
